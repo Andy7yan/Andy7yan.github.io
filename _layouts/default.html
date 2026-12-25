@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site">
+    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      <a href="{{ '/' | relative_url }}">Writing</a>
+      <a href="https://github.com/Andy7yan">GitHub</a>
+      <a href="https://x.com/andy7yan">X</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ site.author.name }} · <a href="{{ '/rclone-sync/' | relative_url }}">Personal Rclone Sync</a> · <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>

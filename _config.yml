@@ -1,0 +1,21 @@
+title: Andy7yan
+description: Writing on AI, research and the tools I build.
+url: https://andy7yan.github.io
+baseurl: ""
+lang: en
+timezone: Australia/Sydney
+permalink: /:year/:month/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+author:
+  name: Andy7yan
+social:
+  links:
+    - https://github.com/Andy7yan
+    - https://x.com/andy7yan
+exclude:
+  - README.md
